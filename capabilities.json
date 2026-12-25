@@ -1,0 +1,8 @@
+{
+  "effects": ["fs"],
+  "max_arena_mb": 64,
+  "landlock_paths": [
+    "data:r",
+    "assets:rw"
+  ]
+}

@@ -1,0 +1,4 @@
+build/
+data/*.parquet
+*.tmp
+__pycache__/

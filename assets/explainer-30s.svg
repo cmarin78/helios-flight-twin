@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 190" width="920" height="190" role="img" aria-label="The idea in 30 seconds">
+  <rect width="920" height="190" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="24" y="32" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="15" font-weight="700">The Idea in 30 Seconds — One .hl File, Four Guarantees</text>
+
+  <rect x="24" y="54" width="185" height="106" rx="10" fill="#161b22" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="116" y="82" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="13" font-weight="700">Single .hl Source</text>
+  <text x="116" y="106" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="11">Parquet + Kalman</text>
+  <text x="116" y="124" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,monospace" font-size="11">FFT + 3D SVG</text>
+  <text x="116" y="142" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,monospace" font-size="11">0 C Dependencies</text>
+
+  <path d="M214 107 L240 107" stroke="#8b949e" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="246" y="54" width="195" height="106" rx="10" fill="#161b22" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="343" y="82" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace,monospace" font-size="13" font-weight="700">1. Compile Checks</text>
+  <text x="343" y="106" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="11">SI Units (meter/sec)</text>
+  <text x="343" y="124" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,monospace" font-size="11">7-Effect Law</text>
+  <text x="343" y="142" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,monospace" font-size="11">Rejects mismatches</text>
+
+  <path d="M446 107 L472 107" stroke="#8b949e" stroke-width="2"/>
+
+  <rect x="478" y="54" width="200" height="106" rx="10" fill="#161b22" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="578" y="82" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,monospace" font-size="13" font-weight="700">2. Dual Targets</text>
+  <text x="578" y="106" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="11">Sealed Native (570 KB)</text>
+  <text x="578" y="124" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,monospace" font-size="11">WASM32 Parity</text>
+  <text x="578" y="142" text-anchor="middle" fill="#7ee787" font-family="ui-monospace,monospace" font-size="11">SHA-256 Identical</text>
+
+  <path d="M683 107 L709 107" stroke="#8b949e" stroke-width="2"/>
+
+  <rect x="715" y="54" width="181" height="106" rx="10" fill="#161b22" stroke="#7ee787" stroke-width="1.5"/>
+  <text x="805" y="82" text-anchor="middle" fill="#7ee787" font-family="ui-monospace,monospace" font-size="13" font-weight="700">3. Proof &amp; Jail</text>
+  <text x="805" y="106" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="11">3D + FFT SVGs</text>
+  <text x="805" y="124" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,monospace" font-size="11">Landlock + seccomp</text>
+  <text x="805" y="142" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,monospace" font-size="11">BLAKE3 Receipt</text>
+</svg>

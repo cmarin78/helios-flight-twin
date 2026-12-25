@@ -1,0 +1,10 @@
+// Intentional compile-time SI unit mismatch demo (expected: DIM001).
+fn combine_sensor(alt: Real<meter>, dt: Real<second>) -> Real<meter> {
+    return alt + dt;
+}
+
+fn main() {
+    let a: Real<meter> = 1200.0meter;
+    let t: Real<second> = 2.0second;
+    print(combine_sensor(a, t));
+}

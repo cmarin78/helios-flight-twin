@@ -1,0 +1,484 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" data-helios-kind="signal-spectrogram" data-helios-title="FlightTwin Vibration Spectrogram (500 Hz)">
+<style>
+:root, svg {
+  --bg: #0d1117;
+  --surface: #161b22;
+  --text: #e6edf3;
+  --text-muted: #8b949e;
+  --grid: #21262d;
+  --border: #30363d;
+  --series-1: #22d3ee;
+  --series-2: #a3e635;
+  --series-3: #fb923c;
+  --series-4: #f472b6;
+  --series-5: #38bdf8;
+}
+.helios-bg { fill: #0d1117; fill: var(--bg); }
+.helios-text { fill: #e6edf3; fill: var(--text); font-family: "Helvetica Neue", Arial, sans-serif; }
+.helios-text-muted { fill: #8b949e; fill: var(--text-muted); font-family: "Helvetica Neue", Arial, sans-serif; }
+.helios-axis { stroke: #e6edf3; stroke: var(--text); stroke-width: 1; }
+.helios-grid { stroke: #21262d; stroke: var(--grid); stroke-width: 0.5; }
+.helios-border { stroke: #30363d; stroke: var(--border); stroke-width: 1; }
+.helios-surface { fill: #161b22; fill: var(--surface); stroke: #30363d; stroke: var(--border); }
+.helios-separator { stroke: #0d1117; stroke: var(--bg); }
+.helios-panel-label { fill: #e6edf3; fill: var(--text); font-family: "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 700; }
+</style>
+
+<rect x="0" y="0" width="960" height="560" fill="#ffffff" class="helios-bg" />
+<text x="480" y="28" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#1f2937" class="helios-text">FlightTwin Vibration Spectrogram (500 Hz)</text>
+<rect x="82" y="54" width="746" height="444" fill="none" stroke="#cbd5e1" class="helios-border" />
+<rect x="82" y="484.545" width="57.385" height="13.455" fill="#2d728e"><title>Time: 0.06s, Freq: 0 Hz, Power: -49.9 dB</title></rect>
+<rect x="82" y="471.091" width="57.385" height="13.455" fill="#2a7a8e"><title>Time: 0.06s, Freq: 8 Hz, Power: -47.3 dB</title></rect>
+<rect x="82" y="457.636" width="57.385" height="13.455" fill="#238e8c"><title>Time: 0.06s, Freq: 16 Hz, Power: -40.8 dB</title></rect>
+<rect x="82" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.06s, Freq: 23 Hz, Power: -30.7 dB</title></rect>
+<rect x="82" y="430.727" width="57.385" height="13.455" fill="#a3da37"><title>Time: 0.06s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="82" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.06s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="82" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.06s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="82" y="390.364" width="57.385" height="13.455" fill="#6fcd58"><title>Time: 0.06s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="82" y="376.909" width="57.385" height="13.455" fill="#25a584"><title>Time: 0.06s, Freq: 62 Hz, Power: -33.0 dB</title></rect>
+<rect x="82" y="363.455" width="57.385" height="13.455" fill="#25878d"><title>Time: 0.06s, Freq: 70 Hz, Power: -42.7 dB</title></rect>
+<rect x="82" y="350" width="57.385" height="13.455" fill="#2f6d8e"><title>Time: 0.06s, Freq: 78 Hz, Power: -51.7 dB</title></rect>
+<rect x="82" y="336.545" width="57.385" height="13.455" fill="#306a8e"><title>Time: 0.06s, Freq: 86 Hz, Power: -52.8 dB</title></rect>
+<rect x="82" y="323.091" width="57.385" height="13.455" fill="#248c8c"><title>Time: 0.06s, Freq: 94 Hz, Power: -41.3 dB</title></rect>
+<rect x="82" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.06s, Freq: 102 Hz, Power: -26.4 dB</title></rect>
+<rect x="82" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.06s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="82" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.06s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="82" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.06s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="82" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.06s, Freq: 133 Hz, Power: -36.7 dB</title></rect>
+<rect x="82" y="242.364" width="57.385" height="13.455" fill="#2a798e"><title>Time: 0.06s, Freq: 141 Hz, Power: -47.5 dB</title></rect>
+<rect x="82" y="228.909" width="57.385" height="13.455" fill="#34628d"><title>Time: 0.06s, Freq: 148 Hz, Power: -55.1 dB</title></rect>
+<rect x="82" y="215.455" width="57.385" height="13.455" fill="#3c4e8a"><title>Time: 0.06s, Freq: 156 Hz, Power: -60.9 dB</title></rect>
+<rect x="82" y="202" width="57.385" height="13.455" fill="#423d82"><title>Time: 0.06s, Freq: 164 Hz, Power: -65.7 dB</title></rect>
+<rect x="82" y="188.545" width="57.385" height="13.455" fill="#472d7a"><title>Time: 0.06s, Freq: 172 Hz, Power: -69.8 dB</title></rect>
+<rect x="82" y="175.091" width="57.385" height="13.455" fill="#471e6e"><title>Time: 0.06s, Freq: 180 Hz, Power: -73.5 dB</title></rect>
+<rect x="82" y="161.636" width="57.385" height="13.455" fill="#450f61"><title>Time: 0.06s, Freq: 188 Hz, Power: -76.7 dB</title></rect>
+<rect x="82" y="148.182" width="57.385" height="13.455" fill="#440255"><title>Time: 0.06s, Freq: 195 Hz, Power: -79.7 dB</title></rect>
+<rect x="82" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.06s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="82" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.06s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="82" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.06s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="82" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.06s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="82" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.06s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="82" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.06s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="82" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.06s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="484.545" width="57.385" height="13.455" fill="#46196a"><title>Time: 0.10s, Freq: 0 Hz, Power: -74.5 dB</title></rect>
+<rect x="139.385" y="471.091" width="57.385" height="13.455" fill="#2f6d8e"><title>Time: 0.10s, Freq: 8 Hz, Power: -51.5 dB</title></rect>
+<rect x="139.385" y="457.636" width="57.385" height="13.455" fill="#248a8d"><title>Time: 0.10s, Freq: 16 Hz, Power: -41.8 dB</title></rect>
+<rect x="139.385" y="444.182" width="57.385" height="13.455" fill="#2bab81"><title>Time: 0.10s, Freq: 23 Hz, Power: -30.9 dB</title></rect>
+<rect x="139.385" y="430.727" width="57.385" height="13.455" fill="#a2da37"><title>Time: 0.10s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="139.385" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.10s, Freq: 39 Hz, Power: 0.0 dB</title></rect>
+<rect x="139.385" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.10s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="139.385" y="390.364" width="57.385" height="13.455" fill="#6fce57"><title>Time: 0.10s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="139.385" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.10s, Freq: 62 Hz, Power: -32.6 dB</title></rect>
+<rect x="139.385" y="363.455" width="57.385" height="13.455" fill="#238d8c"><title>Time: 0.10s, Freq: 70 Hz, Power: -40.8 dB</title></rect>
+<rect x="139.385" y="350" width="57.385" height="13.455" fill="#27808e"><title>Time: 0.10s, Freq: 78 Hz, Power: -45.2 dB</title></rect>
+<rect x="139.385" y="336.545" width="57.385" height="13.455" fill="#27808e"><title>Time: 0.10s, Freq: 86 Hz, Power: -45.0 dB</title></rect>
+<rect x="139.385" y="323.091" width="57.385" height="13.455" fill="#22928b"><title>Time: 0.10s, Freq: 94 Hz, Power: -39.3 dB</title></rect>
+<rect x="139.385" y="309.636" width="57.385" height="13.455" fill="#38b877"><title>Time: 0.10s, Freq: 102 Hz, Power: -26.1 dB</title></rect>
+<rect x="139.385" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.10s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="139.385" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.10s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="139.385" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.10s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="139.385" y="255.818" width="57.385" height="13.455" fill="#20998a"><title>Time: 0.10s, Freq: 133 Hz, Power: -37.0 dB</title></rect>
+<rect x="139.385" y="242.364" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.10s, Freq: 141 Hz, Power: -48.2 dB</title></rect>
+<rect x="139.385" y="228.909" width="57.385" height="13.455" fill="#355e8c"><title>Time: 0.10s, Freq: 148 Hz, Power: -56.4 dB</title></rect>
+<rect x="139.385" y="215.455" width="57.385" height="13.455" fill="#3f4787"><title>Time: 0.10s, Freq: 156 Hz, Power: -63.0 dB</title></rect>
+<rect x="139.385" y="202" width="57.385" height="13.455" fill="#45317c"><title>Time: 0.10s, Freq: 164 Hz, Power: -68.8 dB</title></rect>
+<rect x="139.385" y="188.545" width="57.385" height="13.455" fill="#471b6c"><title>Time: 0.10s, Freq: 172 Hz, Power: -74.1 dB</title></rect>
+<rect x="139.385" y="175.091" width="57.385" height="13.455" fill="#440557"><title>Time: 0.10s, Freq: 180 Hz, Power: -79.2 dB</title></rect>
+<rect x="139.385" y="161.636" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 188 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="139.385" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.10s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="484.545" width="57.385" height="13.455" fill="#2c748e"><title>Time: 0.13s, Freq: 0 Hz, Power: -49.3 dB</title></rect>
+<rect x="196.769" y="471.091" width="57.385" height="13.455" fill="#297b8e"><title>Time: 0.13s, Freq: 8 Hz, Power: -46.9 dB</title></rect>
+<rect x="196.769" y="457.636" width="57.385" height="13.455" fill="#238e8c"><title>Time: 0.13s, Freq: 16 Hz, Power: -40.7 dB</title></rect>
+<rect x="196.769" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.13s, Freq: 23 Hz, Power: -30.6 dB</title></rect>
+<rect x="196.769" y="430.727" width="57.385" height="13.455" fill="#a3da37"><title>Time: 0.13s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="196.769" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.13s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="196.769" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.13s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="196.769" y="390.364" width="57.385" height="13.455" fill="#6fcd58"><title>Time: 0.13s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="196.769" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.13s, Freq: 62 Hz, Power: -32.8 dB</title></rect>
+<rect x="196.769" y="363.455" width="57.385" height="13.455" fill="#248a8d"><title>Time: 0.13s, Freq: 70 Hz, Power: -41.9 dB</title></rect>
+<rect x="196.769" y="350" width="57.385" height="13.455" fill="#2a788e"><title>Time: 0.13s, Freq: 78 Hz, Power: -48.0 dB</title></rect>
+<rect x="196.769" y="336.545" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.13s, Freq: 86 Hz, Power: -48.1 dB</title></rect>
+<rect x="196.769" y="323.091" width="57.385" height="13.455" fill="#238f8c"><title>Time: 0.13s, Freq: 94 Hz, Power: -40.4 dB</title></rect>
+<rect x="196.769" y="309.636" width="57.385" height="13.455" fill="#38b878"><title>Time: 0.13s, Freq: 102 Hz, Power: -26.3 dB</title></rect>
+<rect x="196.769" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.13s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="196.769" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.13s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="196.769" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.13s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="196.769" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.13s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="196.769" y="242.364" width="57.385" height="13.455" fill="#2a788e"><title>Time: 0.13s, Freq: 141 Hz, Power: -47.8 dB</title></rect>
+<rect x="196.769" y="228.909" width="57.385" height="13.455" fill="#34618d"><title>Time: 0.13s, Freq: 148 Hz, Power: -55.5 dB</title></rect>
+<rect x="196.769" y="215.455" width="57.385" height="13.455" fill="#3d4c89"><title>Time: 0.13s, Freq: 156 Hz, Power: -61.6 dB</title></rect>
+<rect x="196.769" y="202" width="57.385" height="13.455" fill="#433980"><title>Time: 0.13s, Freq: 164 Hz, Power: -66.7 dB</title></rect>
+<rect x="196.769" y="188.545" width="57.385" height="13.455" fill="#482878"><title>Time: 0.13s, Freq: 172 Hz, Power: -71.1 dB</title></rect>
+<rect x="196.769" y="175.091" width="57.385" height="13.455" fill="#461768"><title>Time: 0.13s, Freq: 180 Hz, Power: -75.0 dB</title></rect>
+<rect x="196.769" y="161.636" width="57.385" height="13.455" fill="#45085a"><title>Time: 0.13s, Freq: 188 Hz, Power: -78.5 dB</title></rect>
+<rect x="196.769" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="196.769" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.13s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="254.154" y="484.545" width="57.385" height="13.455" fill="#2c758e"><title>Time: 0.16s, Freq: 0 Hz, Power: -48.9 dB</title></rect>
+<rect x="254.154" y="471.091" width="57.385" height="13.455" fill="#297c8e"><title>Time: 0.16s, Freq: 8 Hz, Power: -46.6 dB</title></rect>
+<rect x="254.154" y="457.636" width="57.385" height="13.455" fill="#238e8c"><title>Time: 0.16s, Freq: 16 Hz, Power: -40.5 dB</title></rect>
+<rect x="254.154" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.16s, Freq: 23 Hz, Power: -30.6 dB</title></rect>
+<rect x="254.154" y="430.727" width="57.385" height="13.455" fill="#a3da37"><title>Time: 0.16s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="254.154" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.16s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="254.154" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.16s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="254.154" y="390.364" width="57.385" height="13.455" fill="#6fcd58"><title>Time: 0.16s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="254.154" y="376.909" width="57.385" height="13.455" fill="#25a584"><title>Time: 0.16s, Freq: 62 Hz, Power: -33.0 dB</title></rect>
+<rect x="254.154" y="363.455" width="57.385" height="13.455" fill="#25888d"><title>Time: 0.16s, Freq: 70 Hz, Power: -42.7 dB</title></rect>
+<rect x="254.154" y="350" width="57.385" height="13.455" fill="#2f6d8e"><title>Time: 0.16s, Freq: 78 Hz, Power: -51.5 dB</title></rect>
+<rect x="254.154" y="336.545" width="57.385" height="13.455" fill="#306b8e"><title>Time: 0.16s, Freq: 86 Hz, Power: -52.5 dB</title></rect>
+<rect x="254.154" y="323.091" width="57.385" height="13.455" fill="#238c8c"><title>Time: 0.16s, Freq: 94 Hz, Power: -41.2 dB</title></rect>
+<rect x="254.154" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.16s, Freq: 102 Hz, Power: -26.4 dB</title></rect>
+<rect x="254.154" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.16s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="254.154" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.16s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="254.154" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.16s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="254.154" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.16s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="254.154" y="242.364" width="57.385" height="13.455" fill="#2a798e"><title>Time: 0.16s, Freq: 141 Hz, Power: -47.6 dB</title></rect>
+<rect x="254.154" y="228.909" width="57.385" height="13.455" fill="#34628d"><title>Time: 0.16s, Freq: 148 Hz, Power: -55.1 dB</title></rect>
+<rect x="254.154" y="215.455" width="57.385" height="13.455" fill="#3c4e8a"><title>Time: 0.16s, Freq: 156 Hz, Power: -61.0 dB</title></rect>
+<rect x="254.154" y="202" width="57.385" height="13.455" fill="#423c82"><title>Time: 0.16s, Freq: 164 Hz, Power: -65.8 dB</title></rect>
+<rect x="254.154" y="188.545" width="57.385" height="13.455" fill="#472d7a"><title>Time: 0.16s, Freq: 172 Hz, Power: -69.9 dB</title></rect>
+<rect x="254.154" y="175.091" width="57.385" height="13.455" fill="#471e6e"><title>Time: 0.16s, Freq: 180 Hz, Power: -73.5 dB</title></rect>
+<rect x="254.154" y="161.636" width="57.385" height="13.455" fill="#450f61"><title>Time: 0.16s, Freq: 188 Hz, Power: -76.8 dB</title></rect>
+<rect x="254.154" y="148.182" width="57.385" height="13.455" fill="#440255"><title>Time: 0.16s, Freq: 195 Hz, Power: -79.8 dB</title></rect>
+<rect x="254.154" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.16s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="254.154" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.16s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="254.154" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.16s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="254.154" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.16s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="254.154" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.16s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="254.154" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.16s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="254.154" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.16s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="484.545" width="57.385" height="13.455" fill="#413f84"><title>Time: 0.19s, Freq: 0 Hz, Power: -65.1 dB</title></rect>
+<rect x="311.538" y="471.091" width="57.385" height="13.455" fill="#2e6e8e"><title>Time: 0.19s, Freq: 8 Hz, Power: -51.3 dB</title></rect>
+<rect x="311.538" y="457.636" width="57.385" height="13.455" fill="#248a8c"><title>Time: 0.19s, Freq: 16 Hz, Power: -41.8 dB</title></rect>
+<rect x="311.538" y="444.182" width="57.385" height="13.455" fill="#2bab81"><title>Time: 0.19s, Freq: 23 Hz, Power: -30.9 dB</title></rect>
+<rect x="311.538" y="430.727" width="57.385" height="13.455" fill="#a2da37"><title>Time: 0.19s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="311.538" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.19s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="311.538" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.19s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="311.538" y="390.364" width="57.385" height="13.455" fill="#6fce57"><title>Time: 0.19s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="311.538" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.19s, Freq: 62 Hz, Power: -32.5 dB</title></rect>
+<rect x="311.538" y="363.455" width="57.385" height="13.455" fill="#238d8c"><title>Time: 0.19s, Freq: 70 Hz, Power: -40.8 dB</title></rect>
+<rect x="311.538" y="350" width="57.385" height="13.455" fill="#27808e"><title>Time: 0.19s, Freq: 78 Hz, Power: -45.1 dB</title></rect>
+<rect x="311.538" y="336.545" width="57.385" height="13.455" fill="#27808e"><title>Time: 0.19s, Freq: 86 Hz, Power: -45.0 dB</title></rect>
+<rect x="311.538" y="323.091" width="57.385" height="13.455" fill="#22928b"><title>Time: 0.19s, Freq: 94 Hz, Power: -39.3 dB</title></rect>
+<rect x="311.538" y="309.636" width="57.385" height="13.455" fill="#39b877"><title>Time: 0.19s, Freq: 102 Hz, Power: -26.1 dB</title></rect>
+<rect x="311.538" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.19s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="311.538" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.19s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="311.538" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.19s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="311.538" y="255.818" width="57.385" height="13.455" fill="#20998a"><title>Time: 0.19s, Freq: 133 Hz, Power: -37.0 dB</title></rect>
+<rect x="311.538" y="242.364" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.19s, Freq: 141 Hz, Power: -48.2 dB</title></rect>
+<rect x="311.538" y="228.909" width="57.385" height="13.455" fill="#355e8c"><title>Time: 0.19s, Freq: 148 Hz, Power: -56.4 dB</title></rect>
+<rect x="311.538" y="215.455" width="57.385" height="13.455" fill="#3f4787"><title>Time: 0.19s, Freq: 156 Hz, Power: -63.0 dB</title></rect>
+<rect x="311.538" y="202" width="57.385" height="13.455" fill="#45317c"><title>Time: 0.19s, Freq: 164 Hz, Power: -68.9 dB</title></rect>
+<rect x="311.538" y="188.545" width="57.385" height="13.455" fill="#471a6b"><title>Time: 0.19s, Freq: 172 Hz, Power: -74.2 dB</title></rect>
+<rect x="311.538" y="175.091" width="57.385" height="13.455" fill="#440457"><title>Time: 0.19s, Freq: 180 Hz, Power: -79.3 dB</title></rect>
+<rect x="311.538" y="161.636" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 188 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="311.538" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.19s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="484.545" width="57.385" height="13.455" fill="#2e708e"><title>Time: 0.22s, Freq: 0 Hz, Power: -50.5 dB</title></rect>
+<rect x="368.923" y="471.091" width="57.385" height="13.455" fill="#2a798e"><title>Time: 0.22s, Freq: 8 Hz, Power: -47.7 dB</title></rect>
+<rect x="368.923" y="457.636" width="57.385" height="13.455" fill="#238d8c"><title>Time: 0.22s, Freq: 16 Hz, Power: -40.9 dB</title></rect>
+<rect x="368.923" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.22s, Freq: 23 Hz, Power: -30.7 dB</title></rect>
+<rect x="368.923" y="430.727" width="57.385" height="13.455" fill="#a2da37"><title>Time: 0.22s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="368.923" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.22s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="368.923" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.22s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="368.923" y="390.364" width="57.385" height="13.455" fill="#6fce58"><title>Time: 0.22s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="368.923" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.22s, Freq: 62 Hz, Power: -32.8 dB</title></rect>
+<rect x="368.923" y="363.455" width="57.385" height="13.455" fill="#248a8d"><title>Time: 0.22s, Freq: 70 Hz, Power: -41.9 dB</title></rect>
+<rect x="368.923" y="350" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.22s, Freq: 78 Hz, Power: -48.1 dB</title></rect>
+<rect x="368.923" y="336.545" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.22s, Freq: 86 Hz, Power: -48.3 dB</title></rect>
+<rect x="368.923" y="323.091" width="57.385" height="13.455" fill="#238f8c"><title>Time: 0.22s, Freq: 94 Hz, Power: -40.4 dB</title></rect>
+<rect x="368.923" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.22s, Freq: 102 Hz, Power: -26.3 dB</title></rect>
+<rect x="368.923" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.22s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="368.923" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.22s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="368.923" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.22s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="368.923" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.22s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="368.923" y="242.364" width="57.385" height="13.455" fill="#2a788e"><title>Time: 0.22s, Freq: 141 Hz, Power: -47.8 dB</title></rect>
+<rect x="368.923" y="228.909" width="57.385" height="13.455" fill="#34618d"><title>Time: 0.22s, Freq: 148 Hz, Power: -55.5 dB</title></rect>
+<rect x="368.923" y="215.455" width="57.385" height="13.455" fill="#3d4c89"><title>Time: 0.22s, Freq: 156 Hz, Power: -61.6 dB</title></rect>
+<rect x="368.923" y="202" width="57.385" height="13.455" fill="#433981"><title>Time: 0.22s, Freq: 164 Hz, Power: -66.6 dB</title></rect>
+<rect x="368.923" y="188.545" width="57.385" height="13.455" fill="#482978"><title>Time: 0.22s, Freq: 172 Hz, Power: -71.0 dB</title></rect>
+<rect x="368.923" y="175.091" width="57.385" height="13.455" fill="#461869"><title>Time: 0.22s, Freq: 180 Hz, Power: -74.8 dB</title></rect>
+<rect x="368.923" y="161.636" width="57.385" height="13.455" fill="#45095b"><title>Time: 0.22s, Freq: 188 Hz, Power: -78.2 dB</title></rect>
+<rect x="368.923" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="368.923" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.22s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="426.308" y="484.545" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.26s, Freq: 0 Hz, Power: -48.3 dB</title></rect>
+<rect x="426.308" y="471.091" width="57.385" height="13.455" fill="#287d8e"><title>Time: 0.26s, Freq: 8 Hz, Power: -46.2 dB</title></rect>
+<rect x="426.308" y="457.636" width="57.385" height="13.455" fill="#238f8c"><title>Time: 0.26s, Freq: 16 Hz, Power: -40.4 dB</title></rect>
+<rect x="426.308" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.26s, Freq: 23 Hz, Power: -30.6 dB</title></rect>
+<rect x="426.308" y="430.727" width="57.385" height="13.455" fill="#a3da37"><title>Time: 0.26s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="426.308" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.26s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="426.308" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.26s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="426.308" y="390.364" width="57.385" height="13.455" fill="#6fcd58"><title>Time: 0.26s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="426.308" y="376.909" width="57.385" height="13.455" fill="#25a584"><title>Time: 0.26s, Freq: 62 Hz, Power: -33.0 dB</title></rect>
+<rect x="426.308" y="363.455" width="57.385" height="13.455" fill="#25888d"><title>Time: 0.26s, Freq: 70 Hz, Power: -42.7 dB</title></rect>
+<rect x="426.308" y="350" width="57.385" height="13.455" fill="#2e6e8e"><title>Time: 0.26s, Freq: 78 Hz, Power: -51.3 dB</title></rect>
+<rect x="426.308" y="336.545" width="57.385" height="13.455" fill="#306c8e"><title>Time: 0.26s, Freq: 86 Hz, Power: -52.1 dB</title></rect>
+<rect x="426.308" y="323.091" width="57.385" height="13.455" fill="#238c8c"><title>Time: 0.26s, Freq: 94 Hz, Power: -41.2 dB</title></rect>
+<rect x="426.308" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.26s, Freq: 102 Hz, Power: -26.4 dB</title></rect>
+<rect x="426.308" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.26s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="426.308" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.26s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="426.308" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.26s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="426.308" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.26s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="426.308" y="242.364" width="57.385" height="13.455" fill="#2a798e"><title>Time: 0.26s, Freq: 141 Hz, Power: -47.6 dB</title></rect>
+<rect x="426.308" y="228.909" width="57.385" height="13.455" fill="#34628d"><title>Time: 0.26s, Freq: 148 Hz, Power: -55.1 dB</title></rect>
+<rect x="426.308" y="215.455" width="57.385" height="13.455" fill="#3c4e8a"><title>Time: 0.26s, Freq: 156 Hz, Power: -61.0 dB</title></rect>
+<rect x="426.308" y="202" width="57.385" height="13.455" fill="#423c82"><title>Time: 0.26s, Freq: 164 Hz, Power: -65.8 dB</title></rect>
+<rect x="426.308" y="188.545" width="57.385" height="13.455" fill="#472c7a"><title>Time: 0.26s, Freq: 172 Hz, Power: -70.0 dB</title></rect>
+<rect x="426.308" y="175.091" width="57.385" height="13.455" fill="#471d6e"><title>Time: 0.26s, Freq: 180 Hz, Power: -73.6 dB</title></rect>
+<rect x="426.308" y="161.636" width="57.385" height="13.455" fill="#450f61"><title>Time: 0.26s, Freq: 188 Hz, Power: -76.8 dB</title></rect>
+<rect x="426.308" y="148.182" width="57.385" height="13.455" fill="#440255"><title>Time: 0.26s, Freq: 195 Hz, Power: -79.9 dB</title></rect>
+<rect x="426.308" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.26s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="426.308" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.26s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="426.308" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.26s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="426.308" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.26s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="426.308" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.26s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="426.308" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.26s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="426.308" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.26s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="484.545" width="57.385" height="13.455" fill="#38598b"><title>Time: 0.29s, Freq: 0 Hz, Power: -57.8 dB</title></rect>
+<rect x="483.692" y="471.091" width="57.385" height="13.455" fill="#2d708e"><title>Time: 0.29s, Freq: 8 Hz, Power: -50.5 dB</title></rect>
+<rect x="483.692" y="457.636" width="57.385" height="13.455" fill="#248b8c"><title>Time: 0.29s, Freq: 16 Hz, Power: -41.6 dB</title></rect>
+<rect x="483.692" y="444.182" width="57.385" height="13.455" fill="#2bab81"><title>Time: 0.29s, Freq: 23 Hz, Power: -30.9 dB</title></rect>
+<rect x="483.692" y="430.727" width="57.385" height="13.455" fill="#a2da37"><title>Time: 0.29s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="483.692" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.29s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="483.692" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.29s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="483.692" y="390.364" width="57.385" height="13.455" fill="#6fce57"><title>Time: 0.29s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="483.692" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.29s, Freq: 62 Hz, Power: -32.5 dB</title></rect>
+<rect x="483.692" y="363.455" width="57.385" height="13.455" fill="#238d8c"><title>Time: 0.29s, Freq: 70 Hz, Power: -40.8 dB</title></rect>
+<rect x="483.692" y="350" width="57.385" height="13.455" fill="#27808e"><title>Time: 0.29s, Freq: 78 Hz, Power: -45.1 dB</title></rect>
+<rect x="483.692" y="336.545" width="57.385" height="13.455" fill="#27818e"><title>Time: 0.29s, Freq: 86 Hz, Power: -44.9 dB</title></rect>
+<rect x="483.692" y="323.091" width="57.385" height="13.455" fill="#22928b"><title>Time: 0.29s, Freq: 94 Hz, Power: -39.3 dB</title></rect>
+<rect x="483.692" y="309.636" width="57.385" height="13.455" fill="#39b877"><title>Time: 0.29s, Freq: 102 Hz, Power: -26.1 dB</title></rect>
+<rect x="483.692" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.29s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="483.692" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.29s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="483.692" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.29s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="483.692" y="255.818" width="57.385" height="13.455" fill="#20998a"><title>Time: 0.29s, Freq: 133 Hz, Power: -37.0 dB</title></rect>
+<rect x="483.692" y="242.364" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.29s, Freq: 141 Hz, Power: -48.2 dB</title></rect>
+<rect x="483.692" y="228.909" width="57.385" height="13.455" fill="#355e8c"><title>Time: 0.29s, Freq: 148 Hz, Power: -56.4 dB</title></rect>
+<rect x="483.692" y="215.455" width="57.385" height="13.455" fill="#3f4787"><title>Time: 0.29s, Freq: 156 Hz, Power: -63.1 dB</title></rect>
+<rect x="483.692" y="202" width="57.385" height="13.455" fill="#46307c"><title>Time: 0.29s, Freq: 164 Hz, Power: -68.9 dB</title></rect>
+<rect x="483.692" y="188.545" width="57.385" height="13.455" fill="#471a6b"><title>Time: 0.29s, Freq: 172 Hz, Power: -74.3 dB</title></rect>
+<rect x="483.692" y="175.091" width="57.385" height="13.455" fill="#440356"><title>Time: 0.29s, Freq: 180 Hz, Power: -79.5 dB</title></rect>
+<rect x="483.692" y="161.636" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 188 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="483.692" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.29s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="484.545" width="57.385" height="13.455" fill="#306b8e"><title>Time: 0.32s, Freq: 0 Hz, Power: -52.3 dB</title></rect>
+<rect x="541.077" y="471.091" width="57.385" height="13.455" fill="#2b768e"><title>Time: 0.32s, Freq: 8 Hz, Power: -48.6 dB</title></rect>
+<rect x="541.077" y="457.636" width="57.385" height="13.455" fill="#238c8c"><title>Time: 0.32s, Freq: 16 Hz, Power: -41.2 dB</title></rect>
+<rect x="541.077" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.32s, Freq: 23 Hz, Power: -30.7 dB</title></rect>
+<rect x="541.077" y="430.727" width="57.385" height="13.455" fill="#a2da37"><title>Time: 0.32s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="541.077" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.32s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="541.077" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.32s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="541.077" y="390.364" width="57.385" height="13.455" fill="#6fce58"><title>Time: 0.32s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="541.077" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.32s, Freq: 62 Hz, Power: -32.8 dB</title></rect>
+<rect x="541.077" y="363.455" width="57.385" height="13.455" fill="#248a8d"><title>Time: 0.32s, Freq: 70 Hz, Power: -42.0 dB</title></rect>
+<rect x="541.077" y="350" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.32s, Freq: 78 Hz, Power: -48.3 dB</title></rect>
+<rect x="541.077" y="336.545" width="57.385" height="13.455" fill="#2b768e"><title>Time: 0.32s, Freq: 86 Hz, Power: -48.5 dB</title></rect>
+<rect x="541.077" y="323.091" width="57.385" height="13.455" fill="#238e8c"><title>Time: 0.32s, Freq: 94 Hz, Power: -40.5 dB</title></rect>
+<rect x="541.077" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.32s, Freq: 102 Hz, Power: -26.3 dB</title></rect>
+<rect x="541.077" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.32s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="541.077" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.32s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="541.077" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.32s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="541.077" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.32s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="541.077" y="242.364" width="57.385" height="13.455" fill="#2a788e"><title>Time: 0.32s, Freq: 141 Hz, Power: -47.8 dB</title></rect>
+<rect x="541.077" y="228.909" width="57.385" height="13.455" fill="#34618d"><title>Time: 0.32s, Freq: 148 Hz, Power: -55.5 dB</title></rect>
+<rect x="541.077" y="215.455" width="57.385" height="13.455" fill="#3d4c89"><title>Time: 0.32s, Freq: 156 Hz, Power: -61.5 dB</title></rect>
+<rect x="541.077" y="202" width="57.385" height="13.455" fill="#433981"><title>Time: 0.32s, Freq: 164 Hz, Power: -66.5 dB</title></rect>
+<rect x="541.077" y="188.545" width="57.385" height="13.455" fill="#482978"><title>Time: 0.32s, Freq: 172 Hz, Power: -70.9 dB</title></rect>
+<rect x="541.077" y="175.091" width="57.385" height="13.455" fill="#46186a"><title>Time: 0.32s, Freq: 180 Hz, Power: -74.7 dB</title></rect>
+<rect x="541.077" y="161.636" width="57.385" height="13.455" fill="#45095c"><title>Time: 0.32s, Freq: 188 Hz, Power: -78.1 dB</title></rect>
+<rect x="541.077" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="541.077" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.32s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="484.545" width="57.385" height="13.455" fill="#2a778e"><title>Time: 0.35s, Freq: 0 Hz, Power: -48.1 dB</title></rect>
+<rect x="598.462" y="471.091" width="57.385" height="13.455" fill="#287d8e"><title>Time: 0.35s, Freq: 8 Hz, Power: -46.1 dB</title></rect>
+<rect x="598.462" y="457.636" width="57.385" height="13.455" fill="#238f8c"><title>Time: 0.35s, Freq: 16 Hz, Power: -40.3 dB</title></rect>
+<rect x="598.462" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.35s, Freq: 23 Hz, Power: -30.6 dB</title></rect>
+<rect x="598.462" y="430.727" width="57.385" height="13.455" fill="#a3da37"><title>Time: 0.35s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="598.462" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.35s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="598.462" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.35s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="598.462" y="390.364" width="57.385" height="13.455" fill="#6fcd58"><title>Time: 0.35s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="598.462" y="376.909" width="57.385" height="13.455" fill="#25a584"><title>Time: 0.35s, Freq: 62 Hz, Power: -33.0 dB</title></rect>
+<rect x="598.462" y="363.455" width="57.385" height="13.455" fill="#25888d"><title>Time: 0.35s, Freq: 70 Hz, Power: -42.6 dB</title></rect>
+<rect x="598.462" y="350" width="57.385" height="13.455" fill="#2e6f8e"><title>Time: 0.35s, Freq: 78 Hz, Power: -51.1 dB</title></rect>
+<rect x="598.462" y="336.545" width="57.385" height="13.455" fill="#2f6c8e"><title>Time: 0.35s, Freq: 86 Hz, Power: -51.8 dB</title></rect>
+<rect x="598.462" y="323.091" width="57.385" height="13.455" fill="#238c8c"><title>Time: 0.35s, Freq: 94 Hz, Power: -41.1 dB</title></rect>
+<rect x="598.462" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.35s, Freq: 102 Hz, Power: -26.4 dB</title></rect>
+<rect x="598.462" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.35s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="598.462" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.35s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="598.462" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.35s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="598.462" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.35s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="598.462" y="242.364" width="57.385" height="13.455" fill="#2a798e"><title>Time: 0.35s, Freq: 141 Hz, Power: -47.6 dB</title></rect>
+<rect x="598.462" y="228.909" width="57.385" height="13.455" fill="#34628d"><title>Time: 0.35s, Freq: 148 Hz, Power: -55.1 dB</title></rect>
+<rect x="598.462" y="215.455" width="57.385" height="13.455" fill="#3c4e8a"><title>Time: 0.35s, Freq: 156 Hz, Power: -61.0 dB</title></rect>
+<rect x="598.462" y="202" width="57.385" height="13.455" fill="#423c82"><title>Time: 0.35s, Freq: 164 Hz, Power: -65.9 dB</title></rect>
+<rect x="598.462" y="188.545" width="57.385" height="13.455" fill="#472c7a"><title>Time: 0.35s, Freq: 172 Hz, Power: -70.0 dB</title></rect>
+<rect x="598.462" y="175.091" width="57.385" height="13.455" fill="#471d6e"><title>Time: 0.35s, Freq: 180 Hz, Power: -73.7 dB</title></rect>
+<rect x="598.462" y="161.636" width="57.385" height="13.455" fill="#450e60"><title>Time: 0.35s, Freq: 188 Hz, Power: -77.0 dB</title></rect>
+<rect x="598.462" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="598.462" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.35s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="484.545" width="57.385" height="13.455" fill="#32658e"><title>Time: 0.38s, Freq: 0 Hz, Power: -54.2 dB</title></rect>
+<rect x="655.846" y="471.091" width="57.385" height="13.455" fill="#2c738e"><title>Time: 0.38s, Freq: 8 Hz, Power: -49.5 dB</title></rect>
+<rect x="655.846" y="457.636" width="57.385" height="13.455" fill="#248c8c"><title>Time: 0.38s, Freq: 16 Hz, Power: -41.4 dB</title></rect>
+<rect x="655.846" y="444.182" width="57.385" height="13.455" fill="#2bab80"><title>Time: 0.38s, Freq: 23 Hz, Power: -30.8 dB</title></rect>
+<rect x="655.846" y="430.727" width="57.385" height="13.455" fill="#a2da37"><title>Time: 0.38s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="655.846" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.38s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="655.846" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.38s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="655.846" y="390.364" width="57.385" height="13.455" fill="#6fce57"><title>Time: 0.38s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="655.846" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.38s, Freq: 62 Hz, Power: -32.6 dB</title></rect>
+<rect x="655.846" y="363.455" width="57.385" height="13.455" fill="#238d8c"><title>Time: 0.38s, Freq: 70 Hz, Power: -40.8 dB</title></rect>
+<rect x="655.846" y="350" width="57.385" height="13.455" fill="#27808e"><title>Time: 0.38s, Freq: 78 Hz, Power: -45.1 dB</title></rect>
+<rect x="655.846" y="336.545" width="57.385" height="13.455" fill="#27818e"><title>Time: 0.38s, Freq: 86 Hz, Power: -44.9 dB</title></rect>
+<rect x="655.846" y="323.091" width="57.385" height="13.455" fill="#22928b"><title>Time: 0.38s, Freq: 94 Hz, Power: -39.3 dB</title></rect>
+<rect x="655.846" y="309.636" width="57.385" height="13.455" fill="#39b877"><title>Time: 0.38s, Freq: 102 Hz, Power: -26.1 dB</title></rect>
+<rect x="655.846" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.38s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="655.846" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.38s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="655.846" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.38s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="655.846" y="255.818" width="57.385" height="13.455" fill="#20998a"><title>Time: 0.38s, Freq: 133 Hz, Power: -37.0 dB</title></rect>
+<rect x="655.846" y="242.364" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.38s, Freq: 141 Hz, Power: -48.2 dB</title></rect>
+<rect x="655.846" y="228.909" width="57.385" height="13.455" fill="#355e8c"><title>Time: 0.38s, Freq: 148 Hz, Power: -56.4 dB</title></rect>
+<rect x="655.846" y="215.455" width="57.385" height="13.455" fill="#3f4787"><title>Time: 0.38s, Freq: 156 Hz, Power: -63.1 dB</title></rect>
+<rect x="655.846" y="202" width="57.385" height="13.455" fill="#46307c"><title>Time: 0.38s, Freq: 164 Hz, Power: -69.0 dB</title></rect>
+<rect x="655.846" y="188.545" width="57.385" height="13.455" fill="#471a6b"><title>Time: 0.38s, Freq: 172 Hz, Power: -74.4 dB</title></rect>
+<rect x="655.846" y="175.091" width="57.385" height="13.455" fill="#440356"><title>Time: 0.38s, Freq: 180 Hz, Power: -79.6 dB</title></rect>
+<rect x="655.846" y="161.636" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 188 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="655.846" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.38s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="484.545" width="57.385" height="13.455" fill="#34628d"><title>Time: 0.42s, Freq: 0 Hz, Power: -55.1 dB</title></rect>
+<rect x="713.231" y="471.091" width="57.385" height="13.455" fill="#2c738e"><title>Time: 0.42s, Freq: 8 Hz, Power: -49.7 dB</title></rect>
+<rect x="713.231" y="457.636" width="57.385" height="13.455" fill="#248c8c"><title>Time: 0.42s, Freq: 16 Hz, Power: -41.4 dB</title></rect>
+<rect x="713.231" y="444.182" width="57.385" height="13.455" fill="#2bab80"><title>Time: 0.42s, Freq: 23 Hz, Power: -30.8 dB</title></rect>
+<rect x="713.231" y="430.727" width="57.385" height="13.455" fill="#a2da37"><title>Time: 0.42s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="713.231" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.42s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="713.231" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.42s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="713.231" y="390.364" width="57.385" height="13.455" fill="#6fce58"><title>Time: 0.42s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="713.231" y="376.909" width="57.385" height="13.455" fill="#26a684"><title>Time: 0.42s, Freq: 62 Hz, Power: -32.8 dB</title></rect>
+<rect x="713.231" y="363.455" width="57.385" height="13.455" fill="#248a8d"><title>Time: 0.42s, Freq: 70 Hz, Power: -42.0 dB</title></rect>
+<rect x="713.231" y="350" width="57.385" height="13.455" fill="#2b768e"><title>Time: 0.42s, Freq: 78 Hz, Power: -48.5 dB</title></rect>
+<rect x="713.231" y="336.545" width="57.385" height="13.455" fill="#2b758e"><title>Time: 0.42s, Freq: 86 Hz, Power: -48.7 dB</title></rect>
+<rect x="713.231" y="323.091" width="57.385" height="13.455" fill="#238e8c"><title>Time: 0.42s, Freq: 94 Hz, Power: -40.6 dB</title></rect>
+<rect x="713.231" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.42s, Freq: 102 Hz, Power: -26.3 dB</title></rect>
+<rect x="713.231" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.42s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="713.231" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.42s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="713.231" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.42s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="713.231" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.42s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="713.231" y="242.364" width="57.385" height="13.455" fill="#2a788e"><title>Time: 0.42s, Freq: 141 Hz, Power: -47.7 dB</title></rect>
+<rect x="713.231" y="228.909" width="57.385" height="13.455" fill="#34618d"><title>Time: 0.42s, Freq: 148 Hz, Power: -55.4 dB</title></rect>
+<rect x="713.231" y="215.455" width="57.385" height="13.455" fill="#3d4d89"><title>Time: 0.42s, Freq: 156 Hz, Power: -61.5 dB</title></rect>
+<rect x="713.231" y="202" width="57.385" height="13.455" fill="#433a81"><title>Time: 0.42s, Freq: 164 Hz, Power: -66.5 dB</title></rect>
+<rect x="713.231" y="188.545" width="57.385" height="13.455" fill="#482979"><title>Time: 0.42s, Freq: 172 Hz, Power: -70.8 dB</title></rect>
+<rect x="713.231" y="175.091" width="57.385" height="13.455" fill="#46196a"><title>Time: 0.42s, Freq: 180 Hz, Power: -74.6 dB</title></rect>
+<rect x="713.231" y="161.636" width="57.385" height="13.455" fill="#450a5c"><title>Time: 0.42s, Freq: 188 Hz, Power: -78.0 dB</title></rect>
+<rect x="713.231" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="713.231" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.42s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="484.545" width="57.385" height="13.455" fill="#2b778e"><title>Time: 0.45s, Freq: 0 Hz, Power: -48.2 dB</title></rect>
+<rect x="770.615" y="471.091" width="57.385" height="13.455" fill="#287d8e"><title>Time: 0.45s, Freq: 8 Hz, Power: -46.2 dB</title></rect>
+<rect x="770.615" y="457.636" width="57.385" height="13.455" fill="#238f8c"><title>Time: 0.45s, Freq: 16 Hz, Power: -40.4 dB</title></rect>
+<rect x="770.615" y="444.182" width="57.385" height="13.455" fill="#2bac80"><title>Time: 0.45s, Freq: 23 Hz, Power: -30.6 dB</title></rect>
+<rect x="770.615" y="430.727" width="57.385" height="13.455" fill="#a3da37"><title>Time: 0.45s, Freq: 31 Hz, Power: -11.2 dB</title></rect>
+<rect x="770.615" y="417.273" width="57.385" height="13.455" fill="#fde725"><title>Time: 0.45s, Freq: 39 Hz, Power: -0.0 dB</title></rect>
+<rect x="770.615" y="403.818" width="57.385" height="13.455" fill="#f2e626"><title>Time: 0.45s, Freq: 47 Hz, Power: -1.4 dB</title></rect>
+<rect x="770.615" y="390.364" width="57.385" height="13.455" fill="#6fcd58"><title>Time: 0.45s, Freq: 55 Hz, Power: -17.5 dB</title></rect>
+<rect x="770.615" y="376.909" width="57.385" height="13.455" fill="#25a584"><title>Time: 0.45s, Freq: 62 Hz, Power: -33.0 dB</title></rect>
+<rect x="770.615" y="363.455" width="57.385" height="13.455" fill="#25888d"><title>Time: 0.45s, Freq: 70 Hz, Power: -42.6 dB</title></rect>
+<rect x="770.615" y="350" width="57.385" height="13.455" fill="#2e6f8e"><title>Time: 0.45s, Freq: 78 Hz, Power: -50.8 dB</title></rect>
+<rect x="770.615" y="336.545" width="57.385" height="13.455" fill="#2f6d8e"><title>Time: 0.45s, Freq: 86 Hz, Power: -51.5 dB</title></rect>
+<rect x="770.615" y="323.091" width="57.385" height="13.455" fill="#238d8c"><title>Time: 0.45s, Freq: 94 Hz, Power: -41.1 dB</title></rect>
+<rect x="770.615" y="309.636" width="57.385" height="13.455" fill="#37b878"><title>Time: 0.45s, Freq: 102 Hz, Power: -26.4 dB</title></rect>
+<rect x="770.615" y="296.182" width="57.385" height="13.455" fill="#c0df2a"><title>Time: 0.45s, Freq: 109 Hz, Power: -7.5 dB</title></rect>
+<rect x="770.615" y="282.727" width="57.385" height="13.455" fill="#d4e228"><title>Time: 0.45s, Freq: 117 Hz, Power: -5.0 dB</title></rect>
+<rect x="770.615" y="269.273" width="57.385" height="13.455" fill="#86d349"><title>Time: 0.45s, Freq: 125 Hz, Power: -14.7 dB</title></rect>
+<rect x="770.615" y="255.818" width="57.385" height="13.455" fill="#209a8a"><title>Time: 0.45s, Freq: 133 Hz, Power: -36.8 dB</title></rect>
+<rect x="770.615" y="242.364" width="57.385" height="13.455" fill="#2a798e"><title>Time: 0.45s, Freq: 141 Hz, Power: -47.6 dB</title></rect>
+<rect x="770.615" y="228.909" width="57.385" height="13.455" fill="#34628d"><title>Time: 0.45s, Freq: 148 Hz, Power: -55.2 dB</title></rect>
+<rect x="770.615" y="215.455" width="57.385" height="13.455" fill="#3c4e8a"><title>Time: 0.45s, Freq: 156 Hz, Power: -61.1 dB</title></rect>
+<rect x="770.615" y="202" width="57.385" height="13.455" fill="#423c82"><title>Time: 0.45s, Freq: 164 Hz, Power: -66.0 dB</title></rect>
+<rect x="770.615" y="188.545" width="57.385" height="13.455" fill="#472c7a"><title>Time: 0.45s, Freq: 172 Hz, Power: -70.1 dB</title></rect>
+<rect x="770.615" y="175.091" width="57.385" height="13.455" fill="#471c6d"><title>Time: 0.45s, Freq: 180 Hz, Power: -73.8 dB</title></rect>
+<rect x="770.615" y="161.636" width="57.385" height="13.455" fill="#450d5f"><title>Time: 0.45s, Freq: 188 Hz, Power: -77.2 dB</title></rect>
+<rect x="770.615" y="148.182" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 195 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="134.727" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 203 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="121.273" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 211 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="107.818" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 219 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="94.364" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 227 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="80.909" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 234 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="67.455" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 242 Hz, Power: -80.0 dB</title></rect>
+<rect x="770.615" y="54" width="57.385" height="13.455" fill="#440154"><title>Time: 0.45s, Freq: 250 Hz, Power: -80.0 dB</title></rect>
+<line x1="82" y1="498" x2="828" y2="498" stroke="#1f2937" class="helios-axis" stroke-width="1.5" />
+<line x1="82" y1="54" x2="82" y2="498" stroke="#1f2937" class="helios-axis" stroke-width="1.5" />
+<line x1="82" y1="498" x2="82" y2="498" stroke="#1f2937" class="helios-axis" stroke-width="1" />
+<text x="82" y="516" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">0 s</text>
+<line x1="268.5" y1="498" x2="268.5" y2="498" stroke="#1f2937" class="helios-axis" stroke-width="1" />
+<text x="268.5" y="516" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">0.128 s</text>
+<line x1="455" y1="498" x2="455" y2="498" stroke="#1f2937" class="helios-axis" stroke-width="1" />
+<text x="455" y="516" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">0.256 s</text>
+<line x1="641.5" y1="498" x2="641.5" y2="498" stroke="#1f2937" class="helios-axis" stroke-width="1" />
+<text x="641.5" y="516" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">0.384 s</text>
+<line x1="828" y1="498" x2="828" y2="498" stroke="#1f2937" class="helios-axis" stroke-width="1" />
+<text x="828" y="516" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">0.512 s</text>
+<text x="455" y="538" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">Time (s)</text>
+<line x1="82" y1="498" x2="828" y2="498" stroke="#e5e7eb" class="helios-grid" stroke-width="1" />
+<text x="74" y="502" text-anchor="end" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">0 Hz</text>
+<line x1="82" y1="276" x2="828" y2="276" stroke="#e5e7eb" class="helios-grid" stroke-width="1" />
+<text x="74" y="280" text-anchor="end" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">125 Hz</text>
+<line x1="82" y1="54" x2="828" y2="54" stroke="#e5e7eb" class="helios-grid" stroke-width="1" />
+<text x="74" y="58" text-anchor="end" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">250 Hz</text>
+<text x="22" y="276" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#6b7280" class="helios-text-muted" transform="rotate(-90 22 276)">Frequency (Hz)</text>
+<defs><linearGradient id="helios-spectrogram-viridis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde725" /><stop offset="0.111" stop-color="#b5de2b" /><stop offset="0.222" stop-color="#6dcd59" /><stop offset="0.333" stop-color="#35b779" /><stop offset="0.444" stop-color="#1f9e89" /><stop offset="0.556" stop-color="#26828e" /><stop offset="0.667" stop-color="#31688e" /><stop offset="0.778" stop-color="#3e4a89" /><stop offset="0.889" stop-color="#482878" /><stop offset="1" stop-color="#440154" /></linearGradient></defs>
+<rect x="862" y="54" width="22" height="444" fill="url(#helios-spectrogram-viridis)" stroke="#cbd5e1" class="helios-border" />
+<text x="890" y="64" font-size="11" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">0 dB</text>
+<text x="890" y="502" font-size="11" font-family="sans-serif" fill="#6b7280" class="helios-text-muted">-80 dB</text>
+<text x="928" y="276" text-anchor="middle" font-size="11" font-family="sans-serif" fill="#6b7280" class="helios-text-muted" transform="rotate(-90 928 276)">Power (dB)</text>
+</svg>

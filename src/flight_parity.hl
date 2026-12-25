@@ -1,0 +1,35 @@
+// Pure deterministic SI + 1D Kalman + BLAKE3/SHA-256 core (runs bit-identically on Native & WASM32).
+fn step_altitude(alt: Real<meter>, vz: Real<meter/second>, dt: Real<second>) -> Real<meter> {
+    return alt + vz * dt;
+}
+
+fn main() {
+    let x = 1200.0;
+    let p = 1.0;
+    let q = 0.02;
+    let r = 0.4;
+
+    let i = 0;
+    let t = 0.0;
+    while i < 128 {
+        let z = 1200.0 + 180.0 * std::math::sin(t * 0.015) + 0.8 * std::math::sin(t * 17.0);
+        // 1D Kalman predict + update
+        p = p + q;
+        let k = p / (p + r);
+        x = x + k * (z - x);
+        p = (1.0 - k) * p;
+        t = t + 0.002;
+        i = i + 1;
+    }
+
+    let alt0: Real<meter> = 1200.0meter;
+    let vz: Real<meter/second> = 12.5meter / 1.0second;
+    let dt: Real<second> = 2.0second;
+    let next_alt = step_altitude(alt0, vz, dt);
+    let pitch: Real<radian> = 0.08radian;
+
+    let alt_val = next_alt / 1.0meter;
+    let pitch_val = pitch / 1.0radian;
+    let payload = $"alt={alt_val}|pitch={pitch_val}|kalman_127={x}|cov={p}";
+    print($"PAYLOAD:{payload}");
+}
