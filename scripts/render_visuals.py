@@ -26,8 +26,8 @@ p_r_px = int(380 * (p["max_rss_mb"] / max_rss))
 
 bench_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" width="820" height="280" role="img" aria-label="Empirical Benchmark Comparison">
   <rect width="820" height="280" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
-  <text x="28" y="34" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="16" font-weight="700">Empirical Measurement (500,000 Parquet Rows · Same Host)</text>
-  <text x="28" y="56" fill="#8b949e" font-family="ui-monospace,monospace" font-size="12">Helios runs full FlightTwin (Parquet + Kalman + 3D SVG + Spectrogram + Landlock/seccomp); Python runs PyArrow pc.sum + Kalman</text>
+  <text x="28" y="34" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="16" font-weight="700">Apples-to-Apples Benchmark (500,000 Parquet Rows · Same Host)</text>
+  <text x="28" y="56" fill="#8b949e" font-family="ui-monospace,monospace" font-size="12">Both run full pipeline: 500k Parquet ingest + Kalman filter + STFT + 3D/Spectrogram SVG render</text>
 
   <!-- Wall Time -->
   <text x="28" y="96" fill="#79c0ff" font-family="ui-monospace,monospace" font-size="13" font-weight="700">Wall Time (s)</text>
