@@ -53,7 +53,7 @@ def measure(cmd):
     return wall_s, rss_kb, proc.stdout.strip()
 
 h_wall, h_rss_kb, h_out = measure(["./build/flight_twin"])
-p_wall, p_rss_kb, p_out = measure(["python3", "scripts/bench_python.py"])
+p_wall, p_rss_kb, p_out = measure(["python3", "benchmarks/bench_python.py"])
 bin_kb = os.path.getsize("build/flight_twin") / 1024.0
 
 results = {
